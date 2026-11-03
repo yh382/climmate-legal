@@ -24,6 +24,6 @@ We believe training should be simple and intuitive. YANU removes the friction fr
 
 Have questions, feedback, or just want to say hi?
 
-**Email**: [support@climmatestudio.com](mailto:support@climmatestudio.com)
+**Email**: [support@yanuclimb.cn](mailto:support@yanuclimb.cn)
 
 ---

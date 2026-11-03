@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # YANU Privacy Policy
 
-**Last Updated: March 27, 2026**
+**Last Updated: November 3, 2026**
 
 YANU ("we," "us," or "our") operates the YANU mobile application (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App.
 
@@ -240,7 +240,7 @@ Your continued use of the App after changes are posted constitutes acceptance of
 
 If you have questions about this Privacy Policy or wish to exercise your data rights, please contact us at:
 
-**Email**: [privacy@climmatestudio.com]
+**Email**: [support@yanuclimb.cn](mailto:support@yanuclimb.cn)
 
 ---
 

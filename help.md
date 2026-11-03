@@ -118,4 +118,4 @@ From the plan overview, you can:
 
 If you can't find what you're looking for, use the **Ask** tab in the Help section of the app to send us a message directly. We'll do our best to respond within 1-2 business days.
 
-You can also reach us at [support@climmate.app](mailto:support@climmate.app).
+You can also reach us at [support@yanuclimb.cn](mailto:support@yanuclimb.cn).

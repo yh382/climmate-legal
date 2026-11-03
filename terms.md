@@ -6,7 +6,7 @@ permalink: /terms/
 
 # YANU Terms of Service
 
-**Last Updated: March 27, 2026**
+**Last Updated: November 3, 2026**
 
 Welcome to YANU. By downloading, installing, or using the YANU mobile application (the "App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree, do not use the App.
 
@@ -141,7 +141,7 @@ We may update these Terms from time to time. We will notify you of material chan
 
 If you have questions about these Terms, please contact us at:
 
-**Email**: [support@climmatestudio.com]
+**Email**: [support@yanuclimb.cn](mailto:support@yanuclimb.cn)
 
 ---
 
