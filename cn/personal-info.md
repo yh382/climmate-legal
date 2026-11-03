@@ -40,4 +40,4 @@ permalink: /cn/personal-info/
 - 在“设置 → 数据 → 导出我的数据”中导出数据；
 - 在“设置 → 删除账号”中注销账号；
 - 在 iPhone“设置”中关闭位置、通知、相机权限；
-- 其他问题请联系 **admin@yanuclimb.cn**。
+- 其他问题请联系 **support@yanuclimb.cn**。

@@ -7,7 +7,7 @@ permalink: /cn/help/
 
 # 帮助中心
 
-**更新日期：2026 年 10 月 28 日**
+**更新日期：2026 年 11 月 3 日**
 
 ## 账号与登录
 
@@ -40,4 +40,4 @@ permalink: /cn/help/
 
 ## 联系我们
 
-**admin@yanuclimb.cn**
+**support@yanuclimb.cn**
