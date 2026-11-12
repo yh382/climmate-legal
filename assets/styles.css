@@ -462,6 +462,23 @@ img {
   text-transform: uppercase;
 }
 
+/* Real screenshot inside the phone frame (the capture already has its own status bar) */
+.screenshot-placeholder--shot {
+  aspect-ratio: 780 / 1696;
+  background: #000;
+}
+
+.screenshot-placeholder--shot::before {
+  display: none;
+}
+
+.screenshot-placeholder--shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 /* Light variant */
 .screenshot-placeholder--light {
   background: #E8E8ED;
